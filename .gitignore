@@ -4,8 +4,8 @@ dist/
 build/
 .env
 
-# Large dataset files
-*.csv
+# Root large dataset (the 338MB one is ignored, but the 3MB VMGuard/vmCloud_data.csv is tracked)
+/vmCloud_data.csv
 
 # Python caches and environments
 __pycache__/
@@ -15,9 +15,6 @@ venv/
 .venv/
 env/
 .ipynb_checkpoints/
-
-# Large model binaries (>100MB)
-*.pkl
 
 # OS Files
 .DS_Store

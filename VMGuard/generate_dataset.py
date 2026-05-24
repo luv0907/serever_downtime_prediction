@@ -9,7 +9,7 @@ from pathlib import Path
 import time
 
 np.random.seed(42)
-N = 2_000_000
+N = 30_000
 
 print(f"Generating {N:,} rows …")
 t0 = time.time()
