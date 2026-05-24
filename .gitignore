@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+dist/
+build/
+.env
+
+# Large dataset files
+*.csv
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.ipynb_checkpoints/
+
+# Large model binaries (>100MB)
+*.pkl
+
+# OS Files
+.DS_Store
